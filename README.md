@@ -7,7 +7,6 @@ It is made using HTML and CSS.
 # To go to my website: https://ndmickma.github.io/CozyStudyCorner/
 
 ### What I learned
-I learned:
 -HTML! I learned more about HTML learning about new tags.
 -CSS! I learned more properties of CSS.
 -How to make gradients in CSS
