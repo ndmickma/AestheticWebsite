@@ -9,11 +9,12 @@ It is made using HTML and CSS.
 ### What I learned
 -HTML! I learned more about HTML learning about new tags.
 -CSS! I learned more properties of CSS.
--How to make gradients in CSS
--How to make 
+-How to make check boxes.
+-How to add music to my website.
 
 ### What I struggled with
--
+-Making the vinyl move (animations) 
+-Making the check boxes dim and cross out when they are checked. 
 
 ## File Overview
 
