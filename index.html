@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cozy Study Corner</title>
+    <!--Cute rounded fonts from Google Fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <!--Top Navigation / Greeting bar -->
+        <header class="top-bar">
+            <div class="brand">
+                <span class="logo-bubble">☁️</span>
+                <div>
+                    <h1>cozy study corner</h1>
+                    <p class="subtitle">daily planner &amp; focus space</p>
+                </div>
+            </div>
+
+            <div class="header-right">
+                <div class="date-pill">📅 Saturday, Dec 5</div>
+                <div class="status-pill">
+                    <span class="pulse-dot"></span>
+                    in focus mode
+                </div>
+            </div>      
+        </header>
+
+        <!-- Soft Affirmation Banner-->
+         <section class="quote-banner">
+            <span class="sparkle">✨</span>
+            <p>"Small steps every day still get you to the finish line. Take a deep breath and start with one task."</p>
+            <span class="sparkle">✨</span>
+         </section>
+
+         <!-- Main Bento Grid -->
+         <main class="bento-grid">
+            <!-- Card 1: Interactive To-Do List-->
+             <section class="card todo-card">
+                <div class="card-header">
+                    <h2>📝 today's checklist</h2>
+                    <span class="tag">6 tasks</span>
+                </div>
+
+                <ul class="todo-list">
+                    <li class="todo-item">
+                        <input type="checkbox" id="task-1" checked>
+                        <label for="task-1">
+                            <span class="custom-check">✓</span>
+                            <span class="task-text">Review class notes &amp; highlight key terms</span>
+                            <span class="pill pill-lavender">study</span>
+                        </label>
+                    </li>
+
+                    <li class="todo-item">
+                        <input type="checkbox" id="task-2">
+                        <label for="task-2">
+                            <span class="custom-check">✓</span>
+                            <span class="task-text">Finish math practice probles (p. 42)</span>
+                            <span class="pill pill-peach">math</span>
+                        </label>
+                    </li>
+
+                    <li class="todo-item">
+                        <input type="checkbox" id="task-3">
+                        <label for="task-3">
+                            <span class="custom-check">✓</span>
+                            <span class="task-text">Read 2 chapters before dinner</span>
+                            <span class="pill pill-butter">reading</span>
+                        </label>
+                    </li>
+
+                    <li class="todo-item">
+                        <input type="checkbox" id="task-4">
+                        <label for="task-4">
+                            <span class="custom-check">✓</span>
+                            <span class="task-text">Drink a full bottle of water</span>
+                            <span class="pill pill-mint">health</span>
+                        </label>
+                    </li>
+
+                    <li class="todo-item">
+                        <input type="checkbox" id="task-5">
+                        <label for="task-5">
+                            <span class="custom-check">✓</span>
+                            <span class="task-text">Organize desk &amp; pack backpack</span>
+                            <span class="pill pill-pink">cozy</span>
+                        </label>
+                    </li>
+
+                    <li class="todo-item">
+                        <input type="checkbox" id="task-6">
+                        <label for="task-6">
+                            <span class="custom-check">✓</span>
+                            <span class="task-text">15-minute stretch break away from screens</span>
+                            <span class="pill pill-mint">rest</span>
+                        </label>
+                    </li>
+                </ul>
+             </section>
+
+             <!-- Card 2: Lo-Fi Music Player -->
+             <section class="card music-card">
+                <div class="card-header">
+                    <h2>🎧 lofi radio</h2>
+                    <div class="equalizer" aria-hidden="true">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+
+                <div class="album-area">
+                    <div class="vinyl-disc">
+                        <div class="vinyl-center">☁️</div>
+                    </div>
+                </div>
+
+                <div class="progress-wrap">
+                    <div class="progress-bar">
+                        <div class="progress-fill"></div>
+                    </div>
+                    <div class="time-stamps">
+                        <span>1:42</span>
+                        <span>3:15</span>
+                    </div>
+                </div>
+
+                <div class="player-controls">
+                    <button class="ctrl-btn" type="button" title="Previous">⏮</button>
+                    <button class="ctrl-btn play-btn" type="button" title="Play / Pause">⏸</button>
+                    <button class="ctrl-btn" type="button" title="Next">⏭</button>
+                </div>
+             </section>
+         </main>
+    </div>
+    
+</body>
+</html>
