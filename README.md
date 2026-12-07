@@ -15,6 +15,7 @@ It is made using HTML and CSS.
 ### What I struggled with
 -Making the vinyl move (animations) 
 -Making the check boxes dim and cross out when they are checked. 
+-Making the date update.
 
 ## File Overview
 
