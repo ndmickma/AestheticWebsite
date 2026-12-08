@@ -19,5 +19,5 @@ Cozy Study Corner is a pastel-themed daily planner and focus dashboard built wit
 
 
 ### AI Declaration
-I used AI to help me design the UI to make it more inviting and pleasing to the eye, ONLY USED FOR DESIGNING NOT FOR WRITING CODE (Proof of this is my hackatime tracking hours of 5.2 hours).
+I used AI to help me design the UI to make it more inviting and pleasing to the eye, ONLY USED FOR DESIGNING NOT FOR WRITING CODE (Proof of this is my hackatime tracking hours of 5.3 hours).
 
