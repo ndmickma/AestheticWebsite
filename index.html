@@ -62,7 +62,7 @@
                         <input type="checkbox" id="task-2">
                         <label for="task-2">
                             <span class="custom-check">✓</span>
-                            <span class="task-text">Finish math practice probles (p. 42)</span>
+                            <span class="task-text">Finish math practice problems (p. 42)</span>
                             <span class="pill pill-peach">math</span>
                         </label>
                     </li>
@@ -119,8 +119,13 @@
 
                 <div class="album-area">
                     <div class="vinyl-disc">
-                        <div class="vinyl-center">☁️</div>
+                        <div class="vinyl-center">🙉</div>
                     </div>
+                </div>
+
+                <div class="track-info">
+                    <h3>rainy afternoon tea</h3>
+                    <p>chillhop beats • study mix</p>
                 </div>
 
                 <div class="progress-wrap">
@@ -139,8 +144,91 @@
                     <button class="ctrl-btn" type="button" title="Next">⏭</button>
                 </div>
              </section>
+
+             <!-- Card 3: Mood and Study Goals Tracker-->
+              <section class="card goals-card">
+                <div class="card-header">
+                    <h2>🌸 mood &amp; goals</h2>
+                    <span class="tag">daily check-in</span>
+                </div>
+
+                <p class="section-label">how are you feeling today?</p>
+                <div class="mood-picker">
+                    <button class="mood-btn active" type="button" data-mood="cozy &amp; focused ✨">☁️<span>cozy</span></button>
+                    <button class="mood-btn" type="button" data-mood="energized &amp; ready ⚡">☀️<span>bright</span></button>
+                    <button class="mood-btn" type="button" data-mood="a little sleepy 🍵">🌙<span>sleepy</span></button>
+                    <button class="mood-btn" type="button" data-mood="taking it slow 🌷">🍓<span>chill</span></button>
+                </div>
+                <p class="mood-status" id="mood-status">current vibe: cozy &amp; focused ✨</p>
+
+                <p class="section-label">study goals</p>
+                <div class="goal-list">
+                    <div class="goal-item">
+                        <div class="goal-top">
+                            <span>📚 deep focus time</span>
+                            <span>45 / 60 min</span>
+                        </div>
+                        <div class="goal-bar"><div class="goal-fill fill-lavender" style="width: 75%"></div></div>
+                    </div>
+
+                    <div class="goal-item">
+                        <div class="goal-top">
+                            <span>💧 hydration goal</span>
+                            <span>5 / 8 cups</span>
+                        </div>
+                        <div class="goal-bar"><div class="goal-fill fill-mint" style="width: 62%;"></div></div>
+                    </div>
+
+                    <div class="goal-item">
+                        <div class="goal-top">
+                            <span>✨ weekly flashcards</span>
+                            <span>18 / 20 cards</span>
+                        </div>
+                        <div class="goal-bar"><div class="goal-fill fill-pink" style="width: 90%;"></div></div>
+                    </div>
+                </div>
+              </section>
+
+              <!-- Card 4: Tilted Sticky Notes Wall-->
+               <section class="card notes-card">
+                <div class="card-header">
+                    <h2>📌 sticky notes</h2>
+                    <span class="tag">reminders</span>
+                </div>
+
+                <div class="notes-grid">
+                    <div class="sticky-note note-butter">
+                        <div class="tape"></div>
+                        <h3>quiz on friday!</h3>
+                        <p>Review chapters 4 &amp; 5 and make a mini cheat sheet for formulas.</p>
+                    </div>
+
+                    <div class="sticky-note note-pink">
+                        <div class="tape"></div>
+                        <h3>don't forget 💌</h3>
+                        <p>Unclench your jaw, drop your shoulders, and sip some water.</p>
+                    </div>
+
+                    <div class="sticky-note note-mint">
+                        <div class="tape"></div>
+                        <h3>reward ideas 🧋</h3>
+                        <p>Iced matcha latte + 1 episode of my favorite show after finishing tasks.</p>
+                    </div>
+
+                    <div class="sticky-note note-lavender">
+                        <div class="tape"></div>
+                        <h3>weekend plans</h3>
+                        <p>Clean desk, update playlists, and try a new baking  recipe.</p>
+                    </div>
+                </div>
+             </section>
          </main>
+         <!-- Cozy Footer -->
+          <footer class="cozy-footer">
+            <p>made with pastel vibes &amp; focus ☁️ • take breaks often</p>
+          </footer>
     </div>
-    
+
+    <script src="script.js"></script>
 </body>
 </html>
