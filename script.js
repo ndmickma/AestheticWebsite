@@ -22,7 +22,7 @@ moodButtons.forEach((btn) => {
 
 // === Lo-Fi Music Player ===
 const tracks = [
-    { title: 'rainy afternoon tea', artist: 'chillhop beats • study mix', file: 'music/rainy.wav' },
+    { title: 'rainy afternoon', artist: 'chillhop beats • study mix', file: 'music/rainy.wav' },
     { title: 'midnight matcha', artist: 'cozy synth • late night', file: 'music/matcha.wav' },
     { title: 'clouds over hills', artist: 'pastel lofi • focus radio', file: 'music/clouds.wav' }
 ];

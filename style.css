@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Patrick+Hand&display=swap');
+
 /* === Color Palette and Variables === */
 :root {
     --bg-cream: #fdfbf7;
@@ -25,7 +27,7 @@
 }
 
 body {
-    font-family: 'Nunito', sans-serif;
+    font-family: 'DM Sans', sans-serif;
     color: var(--text-main);
     background-color: var(--bg-cream);
     /*Creates a cute dotted bullet journal background */
@@ -36,7 +38,7 @@ body {
 }
 
 h1, h2, h3 {
-    font-family: 'Fredoka', sans-serif;
+    font-family: 'Fraunces', serif;
     font-weight: 600;
 }
 
@@ -141,8 +143,9 @@ h1, h2, h3 {
     justify-content: center;
     gap: 12px;
     text-align: center;
+    font-family: 'Patrick Hand', cursive;
     font-weight: 700;
-    font-size: 0.95rem;
+    font-size: 1.15rem;
     color: var(--text-main);
     border: 2px solid #ffffff;
     box-shadow: var(--shadow-soft);
@@ -458,7 +461,7 @@ h1, h2, h3 {
     border-radius: 16px;
     border: 2px solid var(--border-soft);
     background-color: var(--bg-cream);
-    font-family: 'Nunito', sans-serif;
+    font-family: 'DM Sans', sans-serif;
     font-size: 1.3rem;
     cursor: pointer;
     transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
@@ -543,13 +546,15 @@ h1, h2, h3 {
 }
 
 .sticky-note h3 {
-    font-size: 1rem;
+    font-family: 'Patrick Hand', cursive;
+    font-size: 1.25rem;
     margin-bottom: 6px;
 }
 
 .sticky-note p {
-    font-size: 0.88rem;
-    line-height: 1.45;
+    font-family: 'Patrick Hand', cursive;
+    font-size: 1.08rem;
+    line-height: 1.4;
 }
 
 .note-butter { background-color: var(--butter); transform: rotate(-1.5deg); }
