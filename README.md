@@ -2,7 +2,7 @@
 
 Cozy Study Corner is a pastel-themed daily planner and focus dashboard built with HTML, CSS, and JavaScript. Styled like a dotted bullet journal, it features a live automatic date display, an interactive to-do checklist, a working lo-fi music player with a spinning vinyl animation with actual Lo-Fi music, a clickable mood and study goals tracker, and a sticky-note reminder wall.
 
-# To go to my website: https://ndmickma.github.io/CozyStudyCorner/
+# To go to my website: [https://ndmickma.github.io/CozyStudyCorner/](https://ndmickma.github.io/AestheticWebsite/)
 
 ### What I learned
 -HTML! I learned more about HTML learning about new tags.
