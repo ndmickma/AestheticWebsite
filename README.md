@@ -23,6 +23,9 @@ That's this file. This is the place to tell people more about what your website 
 
 ### ← index.html
 
+### AI Declaration
+I used AI to help me design the UI to make it more inviting and pleasing to the eye, ONLY USED FOR DESIGNING NOT FOR WRITING CODE (Proof of this is my hackatime tracking hours of 5.2 hours).
+
 My main code.
 
 ### ← style.css
